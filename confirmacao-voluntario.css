@@ -1,0 +1,140 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(19deg, rgba(94, 126, 237, 1) 35%, rgba(0, 123, 255, 1) 100%);
+  text-align: center;
+  padding: 40px;
+}
+
+/* CONTAINER */
+.container-confirmacao {
+  background: #fff;
+  max-width: 420px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+/* ÍCONE */
+.icon-sucesso {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #e8f3ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon-sucesso img {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+}
+
+/* TEXTOS */
+h1 {
+  margin-bottom: 5px;
+  font-size: 26px;
+}
+
+.subtitulo {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* PASSOS */
+.card-passos {
+  background: #2563eb;
+  color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.card-passos h3 {
+  margin-bottom: 10px;
+}
+
+.card-passos ul {
+  list-style: none;
+}
+
+.card-passos li {
+  margin: 10px 0;
+}
+
+/* BENEFÍCIOS */
+.cards-beneficios {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.card-item {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  width: 100%;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* BOTÃO */
+.btn-voltar {
+  display: block;
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 25px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-voltar.blue {
+  background: #1658a3;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 500px) {
+
+  body {
+    padding: 20px;
+  }
+
+  .container-confirmacao {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .icon-sucesso {
+    width: 120px;
+    height: 120px;
+  }
+
+  .cards-beneficios {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .card-item {
+    font-size: 15px;
+    padding: 14px;
+  }
+
+  .card-passos {
+    font-size: 15px;
+  }
+}
+

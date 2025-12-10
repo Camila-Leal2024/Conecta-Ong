@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Conecta Ongs</title>
+</head>
+<body>
+
+   <header class="header-site">
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <span>Conecta Ongs</span>
+                </div>
+
+                <!-- BOTÃO DO MENU MOBILE -->
+                <div class="menu-btn" id="menu-btn">
+                    ☰
+                </div>
+
+                    <ul id="menu-list">
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#entrar">Entrar</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+        <div class="content">
+            <h1>Conectando ONGs e Voluntários</h1>
+            <p>Uma plataforma que une organizações sociais com pessoas dispostas a fazer a diferença.</p>
+            <p>Junte-se a nós e transforme o mundo através do voluntariado.</p>
+        </div>
+
+        <div class="imagem">
+            <img src="assets/voluntario2.jpeg" alt="Voluntário">
+        </div>
+    </section>
+
+    <!-- ESTATÍSTICAS -->
+    <section class="estatisticas">
+        <div class="stat">
+            <h2>500+</h2>
+            <p>ONGs</p>
+        </div>
+
+        <div class="stat">
+            <h2>2.5k+</h2>
+            <p>Voluntários</p>
+        </div>
+
+        <div class="stat">
+            <h2>50k+</h2>
+            <p>Vidas</p>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="sobre">
+        <h2>Sobre o Projeto</h2>
+        <p class="descricao">Nossa missão é fortalecer o terceiro setor conectando ONGs com voluntários.</p>
+
+        <div class="cards">
+            <!-- MISSÃO -->
+            <div class="card">
+                <div class="icon green">
+                    <img src="assets/tiro ao alvo.png" alt="Imagem sobre missão">
+                </div>
+                <h3>Nossa Missão</h3>
+                <p>Facilitar a conexão entre ONGs e voluntários, criando uma rede colaborativa.</p>
+            </div>
+
+            <!-- VISÃO -->
+            <div class="card">
+                <div class="icon blue">
+                    <img src="assets/coração_valor.png" alt="Imagem sobre visão">
+                </div>
+                <h3>Nossa Visão</h3>
+                <p>Ser a principal plataforma de engajamento social do país.</p>
+            </div>
+        </div>
+        <h3 class="sub">Nossos Valores</h3>
+
+            <div class="valores">
+                <div class="valor">
+                    <span class="circle green">
+                        <img src="assets/coração_empatia.png" alt="Valor 1">
+                    </span>
+                    <p>Empatia</p>
+                </div>
+
+                <div class="valor">
+                    <span class="circle blue">
+                     <img src="assets/colaboração.png" alt="Valor 2">
+                    </span>
+                    <p>Colaboração</p>
+                </div>
+
+                <div class="valor">
+                    <span class="circle yellow">
+                        <img src="assets/icone_transparencia.png" alt="Valor 3">
+                    </span>
+                    <p>Transparência</p>
+                </div>
+
+                <div class="valor">
+                    <span class="circle purple">
+                        <img src="assets/icone_impacto.png" alt="Valor 4">
+                    </span>
+                    <p>Impacto</p>
+                </div>
+            </div>
+    </section>
+
+    <!-- COMO FUNCIONA  -->
+    <section class="como-funciona">
+        <h2>Como Funciona</h2>
+
+        <ol>
+            <li>
+                <span class="circle-num">1</span>
+                <strong>Cadastro</strong> – Registre-se na plataforma
+            </li>
+
+            <li>
+                <span class="circle-num">2</span>
+                <strong>Conexão</strong> – Encontre ONGs ou voluntários
+            </li>
+
+            <li>
+                <span class="circle-num">3</span>
+                <strong>Impacto</strong> – Transforme vidas juntos
+            </li>
+        </ol>
+    </section>
+
+    <!-- LOGIN -->
+    <main id="entrar">
+        <section class="login-container">
+
+            <div class="login-box">
+                <h2 class="login-title">BEM-VINDO</h2>
+
+                <div class="cadastro-tabs">
+                    <button class="tab active" data-target="voluntario">Sou Voluntário</button>
+                    <button class="tab" data-target="ong">Sou uma ONG</button>
+                </div>
+
+                <!-- Voluntário -->
+                <form id="voluntario" class="cadastro-form active">
+                    <label>Nome Completo</label>
+                    <input type="text" required>
+
+                    <label>E-mail</label>
+                    <input type="email" required>
+
+                    <label>Telefone</label>
+                    <input type="tel" required>
+
+                    <label>Área de Interesse</label>
+                    <select>
+                        <option>Selecione</option>
+                        <option>Educação</option>
+                        <option>Meio Ambiente</option>
+                        <option>Proteção Animal</option>
+                        <option>Saúde</option>
+                        <option>Ações Sociais</option>
+                    </select>
+
+                    <label>Disponibilidade</label>
+                    <input type="text" required>
+
+                    <button type="submit" class="btn-enviar">Enviar Cadastro</button>
+                </form>
+
+                <!-- ONG -->
+                <form id="ong" class="cadastro-form">
+                    <label>Nome da ONG</label>
+                    <input type="text" required>
+
+                    <label>E-mail</label>
+                    <input type="email" required>
+
+                    <label>Telefone</label>
+                    <input type="tel" required>
+
+                    <label>Descrição da Causa</label>
+                    <textarea required></textarea>
+
+                    <button type="submit" class="btn-enviar">Enviar Cadastro</button>
+                </form>
+
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contato" class="site-footer">
+        <div class="container footer-inner">
+
+            <p>Conectando pessoas e organizações para transformar o mundo</p>
+
+            <p>
+                <img src="assets/icone_email.png" alt="Ícone e-mail">
+                contato@conectaongs.org.br
+            </p>
+
+            <p>
+                <img src="assets/icone_telefone.png" alt="Ícone telefone">
+                (11) 95693-7521
+            </p>
+
+            <p class="copyright">© 2025 Conecta Ongs. Todos os direitos reservados.</p>
+
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
